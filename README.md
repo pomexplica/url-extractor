@@ -4,7 +4,7 @@ Paste the URL of a public page and get its data as JSON, read by the dedicated s
 
 **[Run it on Apify](https://apify.com/pomlabs/url-extractor?utm_source=github&utm_medium=readme&utm_campaign=url-extractor)**: no install, free credit on a new Apify account.
 
-Paste the URL of a public page. The Actor finds the dedicated Pom Labs scraper for that site, runs it with your URL, and returns its items here, as JSON, CSV or Excel. One input for many sites: no need to learn twenty different Actors.
+Paste the URL of a public page. The Actor finds the dedicated Trawlyard scraper for that site, runs it with your URL, and returns its items here, as JSON, CSV or Excel. One input for many sites: no need to learn twenty different Actors.
 
 ## What you pay
 
@@ -79,8 +79,8 @@ claude mcp add url-extractor "https://mcp.apify.com?tools=pomlabs/url-extractor"
 
 ## Support, feedback and requests
 
-Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **pomexplica+support@gmail.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
+Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **support@trawlyard.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
 
-## More Actors by Pom Labs
+## More Actors by Trawlyard
 
 All our Actors: [apify.com/pomlabs](https://apify.com/pomlabs?utm_source=github&utm_medium=readme&utm_campaign=url-extractor)
